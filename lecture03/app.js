@@ -7,8 +7,7 @@ const ai = new GoogleGenAI({
   apiKey : process.env.API_KEY,
     httpOptions: {
         retryOptions: {
-            attempts: 1
-        }
+            attempts: 1  }
     }
 });
 
